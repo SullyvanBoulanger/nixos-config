@@ -122,7 +122,7 @@
   users.users."sully" = {
     isNormalUser = true;
     description = "Sully";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "uinput" ];
     packages = with pkgs; [];
   };
 
@@ -144,21 +144,12 @@
     pkgs.zsh
     pkgs.zoxide
     pkgs.fzf
+    pkgs.lutris
+    pkgs.wine-wayland
+    pkgs.antimicrox
   ];
 
-
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
-  # programs.mtr.enable = true;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
-
-  # List services that you want to enable:
-
-  # Enable the OpenSSH daemon.
-  # services.openssh.enable = true;
+  hardware.uinput.enable = true;
 
   # Open ports in the firewall.
   # networking.firewall.allowedTCPPorts = [ ... ];

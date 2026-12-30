@@ -103,7 +103,7 @@
           enable_builtin_templates = true;
           builtin_ids = [ "umbriel" "luciole" "kitty" ];
           enable_community_templates = true;
-          community_ids = [ "micro" "pywalfox" "fzf" "oh-my-posh" ];
+          community_ids = [ "micro" "pywalfox" "fzf" "oh-my-posh" "discord" ];
      	};
       };
 

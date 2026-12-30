@@ -147,6 +147,7 @@
     pkgs.lutris
     pkgs.wine-wayland
     pkgs.antimicrox
+    pkgs.discord
   ];
 
   hardware.uinput.enable = true;

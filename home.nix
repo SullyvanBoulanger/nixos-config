@@ -29,9 +29,9 @@
 
   programs.luciole = {
   	enable = true;
-#  	settings = {
-#  		
-#  	};
+  	settings = {
+  	  browser.background_opacity = 0.5;
+  	};
   };
 
   programs.noctalia = {
@@ -184,6 +184,7 @@
         "Mod+S" = "spawn noctalia msg panel-toggle session";
         "Mod+C" = "spawn noctalia msg panel-toggle control-center";
         "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
+        "Mod+E" = "spawn luciole";
         "Mod" = "spawn noctalia msg panel-toggle launcher";
         "Print" = "spawn noctalia msg screenshot-region --pick --freeze-screen";
 

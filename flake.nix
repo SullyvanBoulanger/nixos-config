@@ -20,6 +20,8 @@
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    luciole.url = "github:noctalia-dev/luciole";
  };
 
   outputs = { self, nixpkgs, home-manager, ... }@inputs:
@@ -44,11 +46,5 @@
         ];
       };
     };
-#    homeConfiguration = {
-#      nixos = home-manager.lib.homeManagerConfiguration {
-#        inherit pkgs;
-#        modules = [ ./home.nix ];
-#      };
-#    };
   };
 }

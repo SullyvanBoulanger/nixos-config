@@ -11,7 +11,11 @@
       inputs.umbriel.nixosModules.default
       inputs.noctalia.nixosModules.default
       inputs.noctalia-greeter.nixosModules.default
+      inputs.luciole.nixosModules.default
     ];
+
+  programs.luciole.enable = true;
+  services.gvfs.enable = true;
 
   programs.umbriel.enable = true;
 

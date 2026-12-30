@@ -2,6 +2,7 @@
 {
   imports = [
     inputs.umbriel.homeModules.default
+    inputs.luciole.homeModules.default
   ];
 
   home = {
@@ -24,6 +25,13 @@
   	  background_opacity = "0.7";
   	  background_blur = 5;
   	};
+  };
+
+  programs.luciole = {
+  	enable = true;
+#  	settings = {
+#  		
+#  	};
   };
 
   programs.noctalia = {

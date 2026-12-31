@@ -186,7 +186,8 @@
         "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
         "Mod+E" = "spawn luciole";
         "Mod" = "spawn noctalia msg panel-toggle launcher";
-        "Print" = "spawn noctalia msg screenshot-region --pick --freeze-screen";
+        "Print" = "screenshot-all";
+        "Mod+Print" = "screenshot-region";
 
         # Media, volume and brightness keys from any input device, routed through the
         # Noctalia shell so its OSDs show. Safe while the session is locked.
